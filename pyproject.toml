@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dpo-ppo-rlhf-reward-modeling"
+version = "0.1.0"
+description = "Minimal reward modeling + DPO demo (RLHF building blocks)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.1.0",
+  "transformers>=4.44.0",
+  "datasets>=2.19.0",
+  "accelerate>=0.33.0",
+  "trl>=0.9.0",
+  "peft>=0.12.0",
+  "scipy>=1.11.0",
+  "scikit-learn>=1.3.0",
+  "matplotlib>=3.8.0",
+  "huggingface_hub>=0.23.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["reward_modeling*"]
